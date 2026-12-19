@@ -132,6 +132,7 @@ b.w{color:var(--seal)}
 
 .places{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
 .place{background:var(--paper);border:1px solid var(--rule);border-top:6px solid var(--c,var(--zel));padding:.6rem .85rem .8rem}
+.place img{display:block;width:calc(100% + 1.7rem);max-width:none;height:auto;aspect-ratio:12/5;object-fit:cover;margin:-.6rem -.85rem .55rem;border-bottom:1px solid var(--rule)}
 .place b{display:block;font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:1.2rem}
 .place i{display:block;font-style:normal;font-size:.8rem;color:var(--soft);font-weight:700}
 .place span{display:block;font-size:.92rem;line-height:1.65;margin-top:.2rem}
@@ -145,9 +146,8 @@ b.w{color:var(--seal)}
 .faction>p{margin:.3rem 0 .9rem;font-size:.97rem}
 .faction h3{border-left:6px solid var(--c,var(--zel));padding-left:.6rem}
 .people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
-.person{background:var(--paper);border:1px solid var(--rule);display:grid;grid-template-columns:84px 1fr}
-.photo{background:repeating-linear-gradient(135deg,#dfe2d4 0 10px,#d3d7c6 10px 20px);border-right:1px solid var(--rule);display:flex;align-items:center;justify-content:center}
-.photo span{display:flex;align-items:center;justify-content:center;width:52px;height:62px;border:2px solid var(--c,var(--zel));background:var(--sheet);color:var(--c,var(--zel));font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:1.6rem}
+.person{background:var(--paper);border:1px solid var(--rule);display:block}
+img.photo{display:block;width:100%;height:auto;aspect-ratio:960/657;object-fit:cover;border-bottom:1px solid var(--rule);background:#1d2220}
 .person .txt{padding:.6rem .8rem .8rem;min-width:0}
 .person b{display:block;font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:1.25rem;line-height:1.3}
 .person small{display:block;color:var(--navy);font-weight:700;font-size:.82rem;line-height:1.5}
@@ -348,20 +348,19 @@ body{text-align:justify}
 <section class="sheet" id="places" data-form="느티관-04 · 다니실 곳">
   <h2>다니실 곳 <small>집무실에서 경계선까지</small></h2>
   <ul class="places">
-    <li class="place c-house"><b>느티관 집무실</b><i>느티관 · 본관</i><span>대통령의 책상과 결재 서류 더미. 매일 여기서 서명합니다.</span></li>
-    <li class="place c-house"><b>수석 회의실</b><i>느티관 · 본관</i><span>긴 탁자의 아침 회의. 수석들이 같은 안건에 서로 다른 답을 듭니다.</span></li>
-    <li class="place c-house"><b>브리핑룸</b><i>느티관 · 기자실 옆</i><span>기자석과 연단. 매일 17시, 대변인이 섭니다.</span></li>
-    <li class="place c-house"><b>관저</b><i>느티관 · 마당 안</i><span>식당과 서재, 그리고 마당의 느티나무. 아침과 저녁, 한숨 돌리는 자리.</span></li>
-    <li class="place c-hall"><b>국회 본회의장</b><i>가람시</i><span>연설과 표결. 큰 표결이 있는 날이면 의석을 셉니다.</span></li>
-    <li class="place c-out"><b>가람 호텔 협상장</b><i>가람시</i><span>기금 협상단이 묵는 호텔의 회의실. 첫해의 거의 모든 밤이 여기서 갑니다.</span></li>
-    <li class="place c-in"><b>솔뫼 본사 꼭대기 층</b><i>가람시</i><span>그룹 회장실. 가람시가 내려다보입니다.</span></li>
-    <li class="place c-in"><b>동령 조선소</b><i>동령</i><span>크레인과 노련의 농성 천막. 숫자가 얼굴로 보이는 곳입니다.</span></li>
-    <li class="place c-in"><b>가람 시장</b><i>가람시</i><span>떡집과 국밥집. 민심은 여기서 먼저 들립니다.</span></li>
-    <li class="place c-cab"><b>대검찰청</b><i>가람시</i><span>총장실과 특수부. 누구의 이름이 서류에 오르는지.</span></li>
-    <li class="place c-out"><b>경계선 마을</b><i>북쪽 끝</i><span>철조망과 판잣집. 북쪽에서 쪽지가 넘어옵니다.</span></li>
-    <li class="place c-hall"><b>두레당 당사</b><i>시골 읍내</i><span>이층 건물, 총재의 방, 마당의 경운기. 연정의 일은 여기서 풉니다.</span></li>
+    <li class="place c-house"><img src="images/places/office.webp" alt="느티관 집무실" width="960" height="400" loading="lazy"><b>느티관 집무실</b><i>느티관 · 본관</i><span>대통령의 책상과 결재 서류 더미. 매일 여기서 서명합니다.</span></li>
+    <li class="place c-house"><img src="images/places/meeting.webp" alt="수석 회의실" width="960" height="400" loading="lazy"><b>수석 회의실</b><i>느티관 · 본관</i><span>긴 탁자의 아침 회의. 수석들이 같은 안건에 서로 다른 답을 듭니다.</span></li>
+    <li class="place c-house"><img src="images/places/briefing.webp" alt="브리핑룸" width="960" height="400" loading="lazy"><b>브리핑룸</b><i>느티관 · 기자실 옆</i><span>기자석과 연단. 매일 17시, 대변인이 섭니다.</span></li>
+    <li class="place c-house"><img src="images/places/residence.webp" alt="관저" width="960" height="400" loading="lazy"><b>관저</b><i>느티관 · 마당 안</i><span>식당과 서재, 그리고 마당의 느티나무. 아침과 저녁, 한숨 돌리는 자리.</span></li>
+    <li class="place c-hall"><img src="images/places/assembly.webp" alt="국회 본회의장" width="960" height="400" loading="lazy"><b>국회 본회의장</b><i>가람시</i><span>연설과 표결. 큰 표결이 있는 날이면 의석을 셉니다.</span></li>
+    <li class="place c-out"><img src="images/places/hotel.webp" alt="가람 호텔 협상장" width="960" height="400" loading="lazy"><b>가람 호텔 협상장</b><i>가람시</i><span>기금 협상단이 묵는 호텔의 회의실. 첫해의 거의 모든 밤이 여기서 갑니다.</span></li>
+    <li class="place c-in"><img src="images/places/solmoe.webp" alt="솔뫼 본사 꼭대기 층" width="960" height="400" loading="lazy"><b>솔뫼 본사 꼭대기 층</b><i>가람시</i><span>그룹 회장실. 가람시가 내려다보입니다.</span></li>
+    <li class="place c-in"><img src="images/places/shipyard.webp" alt="동령 조선소" width="960" height="400" loading="lazy"><b>동령 조선소</b><i>동령</i><span>크레인과 노련의 농성 천막. 숫자가 얼굴로 보이는 곳입니다.</span></li>
+    <li class="place c-in"><img src="images/places/market.webp" alt="가람 시장" width="960" height="400" loading="lazy"><b>가람 시장</b><i>가람시</i><span>떡집과 국밥집. 민심은 여기서 먼저 들립니다.</span></li>
+    <li class="place c-cab"><img src="images/places/prosecutor.webp" alt="대검찰청" width="960" height="400" loading="lazy"><b>대검찰청</b><i>가람시</i><span>총장실과 특수부. 누구의 이름이 서류에 오르는지.</span></li>
+    <li class="place c-out"><img src="images/places/border.webp" alt="경계선 마을" width="960" height="400" loading="lazy"><b>경계선 마을</b><i>북쪽 끝</i><span>철조망과 판잣집. 북쪽에서 쪽지가 넘어옵니다.</span></li>
+    <li class="place c-hall"><img src="images/places/durae.webp" alt="두레당 당사" width="960" height="400" loading="lazy"><b>두레당 당사</b><i>시골 읍내</i><span>이층 건물, 총재의 방, 마당의 경운기. 연정의 일은 여기서 풉니다.</span></li>
   </ul>
-  <p class="note" style="margin-top:1rem">장소 그림은 준비 중입니다.</p>
 </section>
 
 <section class="sheet" id="people" data-form="느티관-05 · 인물">
@@ -373,13 +372,13 @@ body{text-align:justify}
 <h3>느티관 사람들 <small>일곱</small></h3>
 <p>대통령의 집이자 일터에서 매일 얼굴을 보는 사람들. 같은 편인데 답은 저마다 다릅니다.</p>
 <ul class="people">
-<li class="person"><div class="photo" aria-hidden="true"><span>창</span></div><div class="txt"><b>창기호</b><small>남 · 47 · 비서실장, 스무 해의 동지</small><span class="who">온화하고 일 처리가 빠릅니다. 나쁜 소식은 남에게 시키지 않고 직접 들고 오고, 그 전에 꼭 차를 한 잔 따라 내밉니다.</span><span class="job">날마다 아침 회의를 엽니다. 무엇이 대통령 책상에 오를지 그가 고릅니다.</span><q class="say">일단 차부터 드시죠. 식으면 더 쓴 소식입니다.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>부</span></div><div class="txt"><b>부현오</b><small>남 · 32 · 대변인, 전직 기자</small><span class="who">정직하고 침착합니다. 거짓말을 하지 않고, 말할 수 없는 것은 "말씀 못 드립니다"라고 정확하게 말해서 그 말이 그대로 기사가 됩니다. 기자들은 그를 믿고, 비서실은 그를 무서워합니다. 연단 밖에선 말이 서툴러 사담에도 브리핑 말투가 나옵니다.</span><span class="job">날마다 17시 전에 '오늘 할 말'을 받으러 옵니다.</span><q class="say">대통령님, 그 말 하시면 내일 1면이에요. 좋은 쪽 말고요.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>시</span></div><div class="txt"><b>시도현</b><small>남 · 38 · 경제수석, 기금에서 여덟 해</small><span class="who">기금에서 데려온 경제학자. 위기에서 혼자 숨이 고르고, 보고는 늘 가장 나쁜 경우부터 합니다. 차갑다는 말을 듣지만 숫자 뒤의 사람을 잊지 못해 잠을 못 잡니다.</span><span class="job">아침마다 외환 숫자를 들고 옵니다.</span><q class="say">최악부터 말씀드리겠습니다.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>동</span></div><div class="txt"><b>동혜선</b><small>여 · 47 · 정무수석</small><span class="who">늘 통화 중입니다. 의원 이백오십 명의 생일과 약한 곳을 다 외우고, 밥을 사며 표를 모읍니다. 조용하면 불안해합니다.</span><span class="job">인준과 법안의 표를 세러 옵니다.</span><q class="say">잠깐만요. 네, 의원님. …대통령님, 세 표 모자라요.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>사</span></div><div class="txt"><b>사영빈</b><small>남 · 29 · 여론 행정관, 지하 전산실</small><span class="who">밤새 통신 게시판을 읽어 아침이면 눈이 빨갛습니다. 게시판의 글을 글쓴이의 아이디째 읽어 줍니다. 높은 사람 앞에서도 주눅 들지 않는데, 높은 사람인 줄 몰라서입니다.</span><span class="job">밤마다 '오늘의 게시판'을 보고하러 옵니다.</span><q class="say">게시판 난리예요. 반은 욕이고 반은 더 센 욕이에요.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>탁</span></div><div class="txt"><b>탁이현</b><small>남 · 31 · 수행 경호관</small><span class="who">무뚝뚝하고 침착합니다. 정치에는 끼지 않고, 대통령에게 하는 말은 날씨와 끼니와 동선뿐입니다. 비가 오기 전에 우산을 펴고, 끼니를 거르면 주머니에서 귤을 꺼냅니다. 비든 볕이든 검은 장우산을 대통령 쪽으로 기울여 제 어깨가 젖습니다.</span><span class="job">취임 이튿날부터 늘 곁에서 동선을 지킵니다.</span><q class="say">오후에 비 와요. 우산은 제가 들게요.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>화</span></div><div class="txt"><b>화류안</b><small>남 · 26 · 대통령 전속 사진가</small><span class="who">쾌활하고 겁이 없습니다. 대통령보다 그 옆 사람들을 찍기를 좋아합니다. 졸고 있는 장관, 시장 아주머니, 비 맞는 경호관. 우는 사람은 허락 없이 찍지 않습니다.</span><span class="job">행사마다 따라붙어 그날의 한 장을 찍습니다.</span><q class="say">대통령님, 반 걸음만 비켜 주세요. 뒤에 아주머니 얼굴이 더 좋아요.</q></div></li>
+<li class="person"><img class="photo" src="images/people/chang-giho.webp" alt="창기호의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>창기호</b><small>남 · 47 · 비서실장, 스무 해의 동지</small><span class="who">온화하고 일 처리가 빠릅니다. 나쁜 소식은 남에게 시키지 않고 직접 들고 오고, 그 전에 꼭 차를 한 잔 따라 내밉니다.</span><span class="job">날마다 아침 회의를 엽니다. 무엇이 대통령 책상에 오를지 그가 고릅니다.</span><q class="say">일단 차부터 드시죠. 식으면 더 쓴 소식입니다.</q></div></li>
+<li class="person"><img class="photo" src="images/people/bu-hyeono.webp" alt="부현오의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>부현오</b><small>남 · 32 · 대변인, 전직 기자</small><span class="who">정직하고 침착합니다. 거짓말을 하지 않고, 말할 수 없는 것은 "말씀 못 드립니다"라고 정확하게 말해서 그 말이 그대로 기사가 됩니다. 기자들은 그를 믿고, 비서실은 그를 무서워합니다. 연단 밖에선 말이 서툴러 사담에도 브리핑 말투가 나옵니다.</span><span class="job">날마다 17시 전에 '오늘 할 말'을 받으러 옵니다.</span><q class="say">대통령님, 그 말 하시면 내일 1면이에요. 좋은 쪽 말고요.</q></div></li>
+<li class="person"><img class="photo" src="images/people/si-dohyeon.webp" alt="시도현의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>시도현</b><small>남 · 38 · 경제수석, 기금에서 여덟 해</small><span class="who">기금에서 데려온 경제학자. 위기에서 혼자 숨이 고르고, 보고는 늘 가장 나쁜 경우부터 합니다. 차갑다는 말을 듣지만 숫자 뒤의 사람을 잊지 못해 잠을 못 잡니다.</span><span class="job">아침마다 외환 숫자를 들고 옵니다.</span><q class="say">최악부터 말씀드리겠습니다.</q></div></li>
+<li class="person"><img class="photo" src="images/people/dong-hyeseon.webp" alt="동혜선의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>동혜선</b><small>여 · 47 · 정무수석</small><span class="who">늘 통화 중입니다. 의원 이백오십 명의 생일과 약한 곳을 다 외우고, 밥을 사며 표를 모읍니다. 조용하면 불안해합니다.</span><span class="job">인준과 법안의 표를 세러 옵니다.</span><q class="say">잠깐만요. 네, 의원님. …대통령님, 세 표 모자라요.</q></div></li>
+<li class="person"><img class="photo" src="images/people/sa-yeongbin.webp" alt="사영빈의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>사영빈</b><small>남 · 29 · 여론 행정관, 지하 전산실</small><span class="who">밤새 통신 게시판을 읽어 아침이면 눈이 빨갛습니다. 게시판의 글을 글쓴이의 아이디째 읽어 줍니다. 높은 사람 앞에서도 주눅 들지 않는데, 높은 사람인 줄 몰라서입니다.</span><span class="job">밤마다 '오늘의 게시판'을 보고하러 옵니다.</span><q class="say">게시판 난리예요. 반은 욕이고 반은 더 센 욕이에요.</q></div></li>
+<li class="person"><img class="photo" src="images/people/tak-ihyeon.webp" alt="탁이현의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>탁이현</b><small>남 · 31 · 수행 경호관</small><span class="who">무뚝뚝하고 침착합니다. 정치에는 끼지 않고, 대통령에게 하는 말은 날씨와 끼니와 동선뿐입니다. 비가 오기 전에 우산을 펴고, 끼니를 거르면 주머니에서 귤을 꺼냅니다. 비든 볕이든 검은 장우산을 대통령 쪽으로 기울여 제 어깨가 젖습니다.</span><span class="job">취임 이튿날부터 늘 곁에서 동선을 지킵니다.</span><q class="say">오후에 비 와요. 우산은 제가 들게요.</q></div></li>
+<li class="person"><img class="photo" src="images/people/hwa-ryuan.webp" alt="화류안의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>화류안</b><small>남 · 26 · 대통령 전속 사진가</small><span class="who">쾌활하고 겁이 없습니다. 대통령보다 그 옆 사람들을 찍기를 좋아합니다. 졸고 있는 장관, 시장 아주머니, 비 맞는 경호관. 우는 사람은 허락 없이 찍지 않습니다.</span><span class="job">행사마다 따라붙어 그날의 한 장을 찍습니다.</span><q class="say">대통령님, 반 걸음만 비켜 주세요. 뒤에 아주머니 얼굴이 더 좋아요.</q></div></li>
 </ul>
 </div>
 
@@ -387,10 +386,10 @@ body{text-align:justify}
 <h3>내각과 검찰 <small>넷</small></h3>
 <p>결재를 실제 일로 만드는 사람들. 장관이 움직이지 않으면 서명은 종이로 남습니다.</p>
 <ul class="people">
-<li class="person"><div class="photo" aria-hidden="true"><span>엽</span></div><div class="txt"><b>엽정곤</b><small>남 · 61 · 재무장관, 지난 정부의 차관</small><span class="who">위기를 아는 사람이 그뿐이라 유임됐습니다. 자존심이 세고 고지식하며, 새 정부를 믿지 않습니다. 남은 날수로 말하고, 숫자를 꾸미지 않습니다.</span><span class="job">취임식 날 아침 "이레"를 보고하러 옵니다.</span><q class="say">이레입니다. 아껴도 여드레.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>여</span></div><div class="txt"><b>여정민</b><small>여 · 52 · 외무장관, 서른 해 외교관</small><span class="who">건조하고 단호합니다. 바깥 사람 앞에서는 대통령을 절대 깎지 않지만, 안에서는 대통령에게 가장 냉정합니다. 회의 중에 박하사탕을 깨뭅니다.</span><span class="job">메리디아 대사의 전화와 북쪽의 전갈을 들고 옵니다.</span><q class="say">메리디아는 웃으며 거절합니다. 우리는 웃지 말죠.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>민</span></div><div class="txt"><b>민상구</b><small>남 · 49 · 노동장관, 노련 출신</small><span class="who">다혈질이었는데 지금은 참습니다. 장관 소리가 아직 어색하고, 넥타이를 풀어 손에 쥐고 다닙니다. 옛 동지들에게는 배신자 소리를 듣습니다.</span><span class="job">파업이 번질 때마다 옵니다.</span><q class="say">제가 장관이면 저쪽은 뭡니까. 어제까지 한솥밥 먹던 사람들입니다.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>함</span></div><div class="txt"><b>함서경</b><small>여 · 50 · 검찰총장</small><span class="who">느긋하고 속을 안 보입니다. 정치와 거리를 두고 누구든 수사하는데, 묻는 말에 바로 답하지 않고 웃으며 상대가 먼저 말하기를 기다립니다.</span><span class="job">큰 수사의 결과를 들고 옵니다.</span><q class="say">대통령님도 예외는 아닙니다. 지금은 아니라는 뜻입니다.</q></div></li>
+<li class="person"><img class="photo" src="images/people/yeop-jeonggon.webp" alt="엽정곤의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>엽정곤</b><small>남 · 61 · 재무장관, 지난 정부의 차관</small><span class="who">위기를 아는 사람이 그뿐이라 유임됐습니다. 자존심이 세고 고지식하며, 새 정부를 믿지 않습니다. 남은 날수로 말하고, 숫자를 꾸미지 않습니다.</span><span class="job">취임식 날 아침 "이레"를 보고하러 옵니다.</span><q class="say">이레입니다. 아껴도 여드레.</q></div></li>
+<li class="person"><img class="photo" src="images/people/yeo-jeongmin.webp" alt="여정민의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>여정민</b><small>여 · 52 · 외무장관, 서른 해 외교관</small><span class="who">건조하고 단호합니다. 바깥 사람 앞에서는 대통령을 절대 깎지 않지만, 안에서는 대통령에게 가장 냉정합니다. 회의 중에 박하사탕을 깨뭅니다.</span><span class="job">메리디아 대사의 전화와 북쪽의 전갈을 들고 옵니다.</span><q class="say">메리디아는 웃으며 거절합니다. 우리는 웃지 말죠.</q></div></li>
+<li class="person"><img class="photo" src="images/people/min-sanggu.webp" alt="민상구의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>민상구</b><small>남 · 49 · 노동장관, 노련 출신</small><span class="who">다혈질이었는데 지금은 참습니다. 장관 소리가 아직 어색하고, 넥타이를 풀어 손에 쥐고 다닙니다. 옛 동지들에게는 배신자 소리를 듣습니다.</span><span class="job">파업이 번질 때마다 옵니다.</span><q class="say">제가 장관이면 저쪽은 뭡니까. 어제까지 한솥밥 먹던 사람들입니다.</q></div></li>
+<li class="person"><img class="photo" src="images/people/ham-seo-gyeong.webp" alt="함서경의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>함서경</b><small>여 · 50 · 검찰총장</small><span class="who">느긋하고 속을 안 보입니다. 정치와 거리를 두고 누구든 수사하는데, 묻는 말에 바로 답하지 않고 웃으며 상대가 먼저 말하기를 기다립니다.</span><span class="job">큰 수사의 결과를 들고 옵니다.</span><q class="say">대통령님도 예외는 아닙니다. 지금은 아니라는 뜻입니다.</q></div></li>
 </ul>
 </div>
 
@@ -398,9 +397,9 @@ body{text-align:justify}
 <h3>국회 <small>셋</small></h3>
 <p>표를 쥔 사람들. 우리 편, 연정 상대, 그리고 맞수.</p>
 <ul class="people">
-<li class="person"><div class="photo" aria-hidden="true"><span>맹</span></div><div class="txt"><b>맹순례</b><small>여 · 63 · 두레당 총재</small><span class="who">느긋하고 셈이 빠릅니다. 시골 사람처럼 굴지만 국회에서 가장 오래 살아남았습니다. 사람을 기다리게 하는 법을 알고, 일을 농사로 빗대 말합니다. 국회에도 고무장화를 신고 온다는 소문이 있습니다.</span><span class="job">연정의 조건을 들고 옵니다.</span><q class="say">씨 뿌리고 다음 날 뽑아 보는 사람 봤어? 기다려.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>위</span></div><div class="txt"><b>위수진</b><small>여 · 34 · 너울당 초선 의원, 노동 변호사 출신</small><span class="who">우리 편인데 대통령을 가장 세게 몰아칩니다. 약속을 날짜로 받아 내야 직성이 풀리고, 지킨 약속은 끝까지 믿습니다. 표결에서 기권하지 않습니다.</span><span class="job">개혁 법안의 날짜를 받으러 옵니다.</span><q class="say">그럼 언제요?</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>명</span></div><div class="txt"><b>명재혁</b><small>남 · 42 · 태산당 대표</small><span class="who">말을 잘하는 품위 있는 맞수. 공석에선 날카롭게 공격하고, 사석에선 당신을 진지한 맞수로 대접합니다. 공격하기 전에 꼭 칭찬 하나를 먼저 합니다.</span><span class="job">인준을 앞둔 대표 회담에 옵니다.</span><q class="say">훌륭한 담화였습니다. 그래서 무엇을 하신다는 겁니까?</q></div></li>
+<li class="person"><img class="photo" src="images/people/maeng-sunrye.webp" alt="맹순례의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>맹순례</b><small>여 · 63 · 두레당 총재</small><span class="who">느긋하고 셈이 빠릅니다. 시골 사람처럼 굴지만 국회에서 가장 오래 살아남았습니다. 사람을 기다리게 하는 법을 알고, 일을 농사로 빗대 말합니다. 국회에도 고무장화를 신고 온다는 소문이 있습니다.</span><span class="job">연정의 조건을 들고 옵니다.</span><q class="say">씨 뿌리고 다음 날 뽑아 보는 사람 봤어? 기다려.</q></div></li>
+<li class="person"><img class="photo" src="images/people/wi-sujin.webp" alt="위수진의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>위수진</b><small>여 · 34 · 너울당 초선 의원, 노동 변호사 출신</small><span class="who">우리 편인데 대통령을 가장 세게 몰아칩니다. 약속을 날짜로 받아 내야 직성이 풀리고, 지킨 약속은 끝까지 믿습니다. 표결에서 기권하지 않습니다.</span><span class="job">개혁 법안의 날짜를 받으러 옵니다.</span><q class="say">그럼 언제요?</q></div></li>
+<li class="person"><img class="photo" src="images/people/myeong-jaehyeok.webp" alt="명재혁의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>명재혁</b><small>남 · 42 · 태산당 대표</small><span class="who">말을 잘하는 품위 있는 맞수. 공석에선 날카롭게 공격하고, 사석에선 당신을 진지한 맞수로 대접합니다. 공격하기 전에 꼭 칭찬 하나를 먼저 합니다.</span><span class="job">인준을 앞둔 대표 회담에 옵니다.</span><q class="say">훌륭한 담화였습니다. 그래서 무엇을 하신다는 겁니까?</q></div></li>
 </ul>
 </div>
 
@@ -408,9 +407,9 @@ body{text-align:justify}
 <h3>나라 안 바깥 <small>셋</small></h3>
 <p>느티관 밖에서 판을 흔드는 사람들. 그룹과 공장과 신문.</p>
 <ul class="people">
-<li class="person"><div class="photo" aria-hidden="true"><span>현</span></div><div class="txt"><b>도유건</b><small>남 · 31 · 솔뫼 그룹 회장의 외아들, 기획실 상무</small><span class="who">나른하고 냉소적입니다. 아버지와 그룹을 싫어해 반쯤은 무너지길 바랍니다. 그런데 매주 혼자 동령 공장에 내려갑니다.</span><span class="job">아버지 대신 탄원서를 들고 왔다가 딴소리를 합니다.</span><q class="say">우리 아버지 회사 그냥 망하게 두시죠. 농담 반입니다.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>방</span></div><div class="txt"><b>방태수</b><small>남 · 37 · 전국노동연맹 위원장, 용접공 열여덟 해</small><span class="who">말이 적고 무겁습니다. 협상에서 길게 입을 다물어 맞은편이 먼저 무너지게 하고, 할 말이 끝나면 용접 장갑을 벗어 탁자에 놓습니다. 동료들에게 먼저 읽어 주지 않은 합의문에는 서명하지 않습니다.</span><span class="job">농성장에서 대통령 면담을 요구합니다.</span><q class="say">삼백 명입니다. 다 제 사람입니다.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>곽</span></div><div class="txt"><b>곽준표</b><small>남 · 35 · 가람일보 느티관 출입 기자</small><span class="who">집요하고 퉁명스럽습니다. 싸구려 자판기 커피로 삽니다. 겉은 냉소인데 속은 정의감이 남았고, 취재원은 죽어도 안 팝니다.</span><span class="job">브리핑마다 마지막 질문을 들고 옵니다.</span><q class="say">마지막으로 하나만요.</q></div></li>
+<li class="person"><img class="photo" src="images/people/do-yu-geon.webp" alt="도유건의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>도유건</b><small>남 · 31 · 솔뫼 그룹 회장의 외아들, 기획실 상무</small><span class="who">나른하고 냉소적입니다. 아버지와 그룹을 싫어해 반쯤은 무너지길 바랍니다. 그런데 매주 혼자 동령 공장에 내려갑니다.</span><span class="job">아버지 대신 탄원서를 들고 왔다가 딴소리를 합니다.</span><q class="say">우리 아버지 회사 그냥 망하게 두시죠. 농담 반입니다.</q></div></li>
+<li class="person"><img class="photo" src="images/people/bang-taesu.webp" alt="방태수의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>방태수</b><small>남 · 37 · 전국노동연맹 위원장, 용접공 열여덟 해</small><span class="who">말이 적고 무겁습니다. 협상에서 길게 입을 다물어 맞은편이 먼저 무너지게 하고, 할 말이 끝나면 용접 장갑을 벗어 탁자에 놓습니다. 동료들에게 먼저 읽어 주지 않은 합의문에는 서명하지 않습니다.</span><span class="job">농성장에서 대통령 면담을 요구합니다.</span><q class="say">삼백 명입니다. 다 제 사람입니다.</q></div></li>
+<li class="person"><img class="photo" src="images/people/gwak-junpyo.webp" alt="곽준표의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>곽준표</b><small>남 · 35 · 가람일보 느티관 출입 기자</small><span class="who">집요하고 퉁명스럽습니다. 싸구려 자판기 커피로 삽니다. 겉은 냉소인데 속은 정의감이 남았고, 취재원은 죽어도 안 팝니다.</span><span class="job">브리핑마다 마지막 질문을 들고 옵니다.</span><q class="say">마지막으로 하나만요.</q></div></li>
 </ul>
 </div>
 
@@ -418,12 +417,12 @@ body{text-align:justify}
 <h3>나라 밖 <small>셋</small></h3>
 <p>바다 건너와 철조망 너머에서 온 사람들.</p>
 <ul class="people">
-<li class="person"><div class="photo" aria-hidden="true"><span>헬</span></div><div class="txt"><b>헬레나 보스크</b><small>여 · 45 · 국제안정기금 협상단장</small><span class="who">바다 건너 작은 나라 출신이고, 청람에서 두 해 공부해 우리말을 합니다. 정확하고 차갑습니다. 조건을 말할 때 눈을 피하지 않고, 결코 사과하지 않습니다.</span><span class="job">협상하러 옵니다.</span><q class="say">조건은 바뀌지 않습니다. 순서는 바뀔 수 있습니다.</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>월</span></div><div class="txt"><b>월터 핸스컴</b><small>남 · 55 · 메리디아 합중국 대사</small><span class="who">청람에서 열 해를 산 솔직하고 사람 좋은 대사. 우리말을 꽤 하는데 높임말을 자꾸 틀립니다. 본국의 요구를 숨기지 않아서 오히려 믿을 만합니다.</span><span class="job">본국의 전화를 전하러 옵니다.</span><q class="say">대통령님 밥 먹었어? 아니, 드셨어요?</q></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>리</span></div><div class="txt"><b>리문철</b><small>남 · 36 · 고산 인민공화국의 밀사</small><span class="who">딱딱하고 체면을 지킵니다. 제 나라를 깎는 말은 하지 않습니다. 내미는 음식을 두 번 거절하고 세 번째에 먹습니다.</span><span class="job">경계선 마을에서 쪽지를 보냅니다.</span><q class="say">우리는 구걸하러 온 것이 아닙네다.</q></div></li>
+<li class="person"><img class="photo" src="images/people/helena-bosk.webp" alt="헬레나 보스크의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>헬레나 보스크</b><small>여 · 45 · 국제안정기금 협상단장</small><span class="who">바다 건너 작은 나라 출신이고, 청람에서 두 해 공부해 우리말을 합니다. 정확하고 차갑습니다. 조건을 말할 때 눈을 피하지 않고, 결코 사과하지 않습니다.</span><span class="job">협상하러 옵니다.</span><q class="say">조건은 바뀌지 않습니다. 순서는 바뀔 수 있습니다.</q></div></li>
+<li class="person"><img class="photo" src="images/people/walter-hanscom.webp" alt="월터 핸스컴의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>월터 핸스컴</b><small>남 · 55 · 메리디아 합중국 대사</small><span class="who">청람에서 열 해를 산 솔직하고 사람 좋은 대사. 우리말을 꽤 하는데 높임말을 자꾸 틀립니다. 본국의 요구를 숨기지 않아서 오히려 믿을 만합니다.</span><span class="job">본국의 전화를 전하러 옵니다.</span><q class="say">대통령님 밥 먹었어? 아니, 드셨어요?</q></div></li>
+<li class="person"><img class="photo" src="images/people/ri-muncheol.webp" alt="리문철의 인물 카드" width="960" height="657" loading="lazy"><div class="txt"><b>리문철</b><small>남 · 36 · 고산 인민공화국의 밀사</small><span class="who">딱딱하고 체면을 지킵니다. 제 나라를 깎는 말은 하지 않습니다. 내미는 음식을 두 번 거절하고 세 번째에 먹습니다.</span><span class="job">경계선 마을에서 쪽지를 보냅니다.</span><q class="say">우리는 구걸하러 온 것이 아닙네다.</q></div></li>
 </ul>
 </div>
-  <p class="note" style="margin-top:1.6rem">인물 그림은 준비 중입니다. 등장인물은 전원 성인입니다. 당신은 여자 대통령이고, 연애 대상은 남자 열둘입니다(재무장관과 대사, 여자 여섯은 믿음까지). 로맨스는 원하실 때만, 안건 사이에서 천천히 진전되고, 먼저 다가가셔도 됩니다. 인사권이나 사면으로는 마음을 살 수 없습니다.</p>
+  <p class="note" style="margin-top:1.6rem">등장인물은 전원 성인입니다. 당신은 여자 대통령이고, 연애 대상은 남자 열둘입니다(재무장관과 대사, 여자 여섯은 믿음까지). 로맨스는 원하실 때만, 안건 사이에서 천천히 진전되고, 먼저 다가가셔도 됩니다. 인사권이나 사면으로는 마음을 살 수 없습니다.</p>
 </section>
 
 <section class="sheet" id="start" data-form="느티관-06 · 시작">
